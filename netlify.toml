@@ -1,0 +1,9 @@
+# Use when this folder is the Git repo root (UI-only repo on Netlify)
+[build]
+ command = "npm ci && npm run build"
+ publish = "build"
+
+[[redirects]]
+ from = "/*"
+ to = "/index.html"
+ status = 200
